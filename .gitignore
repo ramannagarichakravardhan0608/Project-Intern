@@ -1,0 +1,10 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+terraform/lambda_package.zip
+*.tfvars
+!terraform.tfvars.example
+__pycache__/
+*.pyc
+.DS_Store
